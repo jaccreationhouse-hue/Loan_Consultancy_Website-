@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us & FAQ | FinEase Consultancy</title>
+  <meta name="description" content="Get in touch with FinEase Loan Consultancy. Submit a loan inquiry, view office contact info, maps, and read our frequently asked questions.">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Theme Init Script -->
+  <script src="js/theme.js"></script>
+</head>
+<body>
+
+  <!-- Page Loading Overlay -->
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-building-columns"></i> FinEase<span>Consultancy</span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner for Inner Page -->
+  <section class="hero" style="min-height: 45vh; padding-top: calc(var(--header-height) + 3rem); padding-bottom: 3rem;">
+    <div class="container" style="display: block; text-align: center;">
+      <div class="hero-content" style="max-width: 800px; margin: 0 auto;">
+        <div class="hero-badge" style="margin: 0 auto 1rem auto;">
+          <i class="fa-solid fa-headset"></i> We're Here to Help You
+        </div>
+        <h1 style="font-size: 3rem; margin-bottom: 1rem;">Contact & <span class="accent">FAQ Support</span></h1>
+        <p class="hero-subtitle" style="margin-bottom: 0;">Have queries about interest rates, documentation, or eligibility? Fill out our inquiry form or browse FAQs below.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section (Form & Details) -->
+  <section class="section-padding reveal-item" id="consultation">
+    <div class="container">
+      <div class="contact-layout">
+        
+        <!-- Contact Inquiry Form -->
+        <div class="contact-form-box">
+          <h3>Submit Inquiry</h3>
+          <form id="contactForm" novalidate>
+            <div class="form-group-grid">
+              
+              <div class="form-group">
+                <label for="name">Name <span style="color:#e53e3e;">*</span></label>
+                <input type="text" id="name" class="form-control" placeholder="Your Full Name">
+                <span class="error-msg">Name is required</span>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number <span style="color:#e53e3e;">*</span></label>
+                <input type="tel" id="phone" class="form-control" placeholder="10-Digit Mobile Number">
+                <span class="error-msg">Valid phone number is required</span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address <span style="color:#e53e3e;">*</span></label>
+                <input type="email" id="email" class="form-control" placeholder="name@domain.com">
+                <span class="error-msg">Valid email is required</span>
+              </div>
+
+              <div class="form-group">
+                <label for="loanType">Loan Type <span style="color:#e53e3e;">*</span></label>
+                <select id="loanType" class="form-control" style="cursor: pointer; height: 49px;">
+                  <option value="" disabled selected>Select Loan Category</option>
+                  <option value="Personal Loan">Personal Loan</option>
+                  <option value="Home Loan">Home Loan</option>
+                  <option value="Business Loan">Business Loan</option>
+                  <option value="Education Loan">Education Loan</option>
+                  <option value="Vehicle Loan">Vehicle Loan</option>
+                  <option value="Mortgage Loan">Mortgage Loan</option>
+                  <option value="Loan Against Property">Loan Against Property</option>
+                  <option value="Gold Loan Assistance">Gold Loan Assistance</option>
+                  <option value="Credit Score Consultation">Credit Score Consultation</option>
+                  <option value="Balance Transfer">Balance Transfer</option>
+                </select>
+                <span class="error-msg">Please select a category</span>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="city">City <span style="color:#e53e3e;">*</span></label>
+                <input type="text" id="city" class="form-control" placeholder="Enter Your City">
+                <span class="error-msg">City is required</span>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="message">Message / Requirements <span style="color:#e53e3e;">*</span></label>
+                <textarea id="message" rows="5" class="form-control" placeholder="Mention loan amount needed, your employment type, etc."></textarea>
+                <span class="error-msg">Message is required</span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+              Submit Inquiry <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+
+        <!-- Contact Information & Map -->
+        <div class="contact-info-box">
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div class="info-details">
+              <h4>Our Address</h4>
+              <p>102, Prime Plaza, Corporate Road, Bandra West, Mumbai - 400050, Maharashtra, India</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-phone-alt"></i>
+            <div class="info-details">
+              <h4>Mobile Number</h4>
+              <p>+91 98765 43210<br>+91 22 2640 1234</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <div class="info-details">
+              <h4>Email Address</h4>
+              <p>contact@fineaseconsultancy.com<br>support@fineaseconsultancy.com</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-clock"></i>
+            <div class="info-details">
+              <h4>Working Hours</h4>
+              <p>Monday - Saturday: 9:30 AM - 6:30 PM<br>Sunday: Closed</p>
+            </div>
+          </div>
+
+          <div class="map-container">
+            <!-- Google Maps Embed Code Placeholder -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.8037303038676!2d72.8258284758249!3d19.028398182168344!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7cec0d52b1b3b%3A0xe5ee82054a3e75e1!2sBandra%20West%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion Section -->
+  <section class="section-padding faq-section reveal-item">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Got Questions?</span>
+        <h2>Frequently Asked Questions</h2>
+        <p>Get instant answers regarding document submissions, bank associations, eligibility rules, and consultant charges.</p>
+      </div>
+
+      <div class="accordion">
+        
+        <!-- FAQ 1 -->
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <h4>What documents are required to apply for a loan?</h4>
+            <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-collapse">
+            <div class="accordion-body">
+              <p>Generally, you need:
+                <br>1. KYC proofs (PAN card, Aadhaar, Passport, or Voter ID).
+                <br>2. Income proofs (Salary slips for the last 3 months, Form 16, or IT Returns for the last 2 years).
+                <br>3. Bank account statements for the last 6 months.
+                <br>Additional property deeds may be required for mortgage or Home loans.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <h4>How long does the loan approval take?</h4>
+            <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-collapse">
+            <div class="accordion-body">
+              <p>Personal loans can be approved in as little as 24 to 48 hours depending on your credit history and profile. Business loans typically take 3 to 5 business days, and Home/Mortgage loans take 7 to 10 working days due to physical verification of assets.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <h4>Which banks do you partner with?</h4>
+            <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-collapse">
+            <div class="accordion-body">
+              <p>We partner with 20+ top lending institutions, including leading national public banks, premium private banks (like HDFC, ICICI, Axis, Kotak), and trusted Non-Banking Financial Companies (NBFCs) to secure you the best deal.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <h4>Is the loan consultation completely free?</h4>
+            <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-collapse">
+            <div class="accordion-body">
+              <p>Yes! Our expert advisory and consultation services are 100% free of charge for applicants. We receive payouts directly from the lending banks upon successful disbursement of your loan.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="accordion-item">
+          <button class="accordion-header">
+            <h4>Can I apply online from any city?</h4>
+            <span class="accordion-icon"><i class="fas fa-chevron-down"></i></span>
+          </button>
+          <div class="accordion-collapse">
+            <div class="accordion-body">
+              <p>Absolutely. You can fill out our online inquiry form from any city across India. Our digital advisors will connect with you via call/email and process your documents electronically, saving you trips to physical branches.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Scroll-to-Top Button -->
+  <button id="scrollTopBtn" class="scroll-to-top" aria-label="Scroll to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand column -->
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 1.5rem; display: inline-flex;">
+            <i class="fa-solid fa-building-columns"></i> FinEase
+          </a>
+          <p>Your premium loan consultancy partner. Helping you secure your financial needs through rapid approvals and banking networks.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Loan Services -->
+        <div class="footer-col">
+          <h4>Loan Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#personal-loan">Personal Loan</a></li>
+            <li><a href="services.html#home-loan">Home Loan</a></li>
+            <li><a href="services.html#business-loan">Business Loan</a></li>
+            <li><a href="services.html#education-loan">Education Loan</a></li>
+            <li><a href="services.html#vehicle-loan">Vehicle Loan</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Newsletter -->
+        <div class="footer-col">
+          <h4>Contact Details</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt"></i> 102, Prime Plaza, Corporate Road, Bandra West, Mumbai - 400050</li>
+            <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+            <li><i class="fas fa-envelope"></i> contact@fineaseconsultancy.com</li>
+          </ul>
+          
+          <h4 style="margin-top: 1.5rem; font-size: 1.1rem;">Newsletter</h4>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+            <input type="email" placeholder="Your Email Address" required>
+            <button type="submit" class="btn btn-primary" style="padding: 0.6rem 1rem; font-size: 0.9rem;">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 FinEase Consultancy. All Rights Reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script to pre-select dropdown options based on URL query parameters -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const loanParam = urlParams.get('loan');
+      if (loanParam) {
+        const selectEl = document.getElementById('loanType');
+        if (selectEl) {
+          // Find matching option
+          for (let option of selectEl.options) {
+            if (option.value.toLowerCase() === loanParam.toLowerCase() || 
+                option.value.replace(/\s+/g, '').toLowerCase() === loanParam.replace(/\s+/g, '').toLowerCase()) {
+              option.selected = true;
+              break;
+            }
+          }
+        }
+      }
+    });
+  </script>
+
+  <!-- Main JavaScript File -->
+  <script src="js/script.js"></script>
+</body>
+</html>

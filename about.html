@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | FinEase Loan Consultancy</title>
+  <meta name="description" content="Learn about FinEase Consultancy. Our mission, vision, core values, and our team of expert financial advisors guiding you to low-rate loans.">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Theme Init Script -->
+  <script src="js/theme.js"></script>
+</head>
+<body>
+
+  <!-- Page Loading Overlay -->
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-building-columns"></i> FinEase<span>Consultancy</span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner for Inner Page -->
+  <section class="hero" style="min-height: 45vh; padding-top: calc(var(--header-height) + 3rem); padding-bottom: 3rem;">
+    <div class="container" style="display: block; text-align: center;">
+      <div class="hero-content" style="max-width: 800px; margin: 0 auto;">
+        <div class="hero-badge" style="margin: 0 auto 1rem auto;">
+          <i class="fa-solid fa-users"></i> Empowering Financial Journeys
+        </div>
+        <h1 style="font-size: 3rem; margin-bottom: 1rem;">About <span class="accent">Our Company</span></h1>
+        <p class="hero-subtitle" style="margin-bottom: 0;">FinEase was founded to simplify borrowing. We connect clients to ideal banking products with transparency.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Company Overview & Mission/Vision -->
+  <section class="section-padding reveal-item">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-box">
+          <div class="about-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=800&q=80" alt="FinEase Corporate Team Office">
+          </div>
+          <div class="about-experience-badge">
+            <h3>15+</h3>
+            <p>Years of Excellence</p>
+          </div>
+        </div>
+        
+        <div class="about-info">
+          <span class="subtitle" style="color: var(--color-primary); font-weight:600; text-transform:uppercase; letter-spacing:2px; font-size:0.875rem;">Who We Are</span>
+          <h3 style="margin-top: 0.5rem;">Leading the Way in Smart Financial Planning</h3>
+          <p>Founded in 2011, FinEase Consultancy has grown into one of the country's most trusted credit advisory firms. We specialize in processing Personal, Home, and Business loans by leveraging our direct partnership with over 20 top-tier banks and financial institutions.</p>
+          
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+            <div>
+              <h4 style="color: var(--color-primary); display:flex; align-items:center; gap:0.5rem; font-size:1.15rem; margin-bottom:0.5rem;"><i class="fa-solid fa-crosshairs"></i> Our Mission</h4>
+              <p style="font-size:0.9rem; margin-bottom:0;">To offer stress-free, transparent loan matching services, ensuring clients get the lowest interest rates with minimum paperwork.</p>
+            </div>
+            <div>
+              <h4 style="color: var(--color-primary); display:flex; align-items:center; gap:0.5rem; font-size:1.15rem; margin-bottom:0.5rem;"><i class="fa-solid fa-eye"></i> Our Vision</h4>
+              <p style="font-size:0.9rem; margin-bottom:0;">To become the country's leading digital loan distribution platform, recognized for ethical consultation and secure client support.</p>
+            </div>
+          </div>
+
+          <h4 style="font-size: 1.2rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem;">Our Core Values</h4>
+          <div class="core-values">
+            <div class="value-item">
+              <i class="fa-solid fa-shield-check"></i>
+              <div>
+                <h4>Integrity First</h4>
+                <p>We work for you, not the banks. Honest advice always comes first.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <i class="fa-solid fa-circle-dollar-to-slot"></i>
+              <div>
+                <h4>Transparency</h4>
+                <p>No hidden fees, no brokerage surprises, full cost disclosure.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <i class="fa-solid fa-seedling"></i>
+              <div>
+                <h4>Client-Centricity</h4>
+                <p>Customizing solutions that fit your budget and capability.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <i class="fa-solid fa-chart-line"></i>
+              <div>
+                <h4>Excellence</h4>
+                <p>Unmatched speed, expert vetting, and smooth execution.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Meet Our Financial Experts -->
+  <section class="section-padding team-section reveal-item">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Our Team</span>
+        <h2>Meet Our Financial Experts</h2>
+        <p>Our leaders bring decades of combined banking, risk advisory, and wealth management experience.</p>
+      </div>
+
+      <div class="team-grid">
+        <!-- Expert 1 -->
+        <div class="team-card">
+          <div class="team-img-box">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80" alt="Vikram Malhotra">
+            <div class="team-socials">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h4>Vikram Malhotra</h4>
+            <p>Founder & Managing Director</p>
+          </div>
+        </div>
+
+        <!-- Expert 2 -->
+        <div class="team-card">
+          <div class="team-img-box">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80" alt="Neha Sen">
+            <div class="team-socials">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h4>Neha Sen</h4>
+            <p>Head of Home Loans & Mortgage</p>
+          </div>
+        </div>
+
+        <!-- Expert 3 -->
+        <div class="team-card">
+          <div class="team-img-box">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80" alt="Rahul Verma">
+            <div class="team-socials">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h4>Rahul Verma</h4>
+            <p>Senior Business Loan Strategist</p>
+          </div>
+        </div>
+
+        <!-- Expert 4 -->
+        <div class="team-card">
+          <div class="team-img-box">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80" alt="Ananya Rao">
+            <div class="team-socials">
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          <div class="team-info">
+            <h4>Ananya Rao</h4>
+            <p>Chief Compliance Officer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Want to work with our experts?</h2>
+        <p>Schedule a call with one of our certified loan advisors today. Our consultations are completely free.</p>
+        <a href="contact.html" class="btn btn-accent btn-lg">Get Free Consultation <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scroll-to-Top Button -->
+  <button id="scrollTopBtn" class="scroll-to-top" aria-label="Scroll to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand column -->
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 1.5rem; display: inline-flex;">
+            <i class="fa-solid fa-building-columns"></i> FinEase
+          </a>
+          <p>Your premium loan consultancy partner. Helping you secure your financial needs through rapid approvals and banking networks.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Loan Services -->
+        <div class="footer-col">
+          <h4>Loan Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#personal-loan">Personal Loan</a></li>
+            <li><a href="services.html#home-loan">Home Loan</a></li>
+            <li><a href="services.html#business-loan">Business Loan</a></li>
+            <li><a href="services.html#education-loan">Education Loan</a></li>
+            <li><a href="services.html#vehicle-loan">Vehicle Loan</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Newsletter -->
+        <div class="footer-col">
+          <h4>Contact Details</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt"></i> 102, Prime Plaza, Corporate Road, Bandra West, Mumbai - 400050</li>
+            <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+            <li><i class="fas fa-envelope"></i> contact@fineaseconsultancy.com</li>
+          </ul>
+          
+          <h4 style="margin-top: 1.5rem; font-size: 1.1rem;">Newsletter</h4>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+            <input type="email" placeholder="Your Email Address" required>
+            <button type="submit" class="btn btn-primary" style="padding: 0.6rem 1rem; font-size: 0.9rem;">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 FinEase Consultancy. All Rights Reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="js/script.js"></script>
+</body>
+</html>

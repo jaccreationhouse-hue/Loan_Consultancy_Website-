@@ -1,0 +1,62 @@
+/* Theme variable definitions for Light and Dark Modes */
+
+:root {
+  /* Common variables */
+  --font-primary: 'Outfit', 'Inter', system-ui, sans-serif;
+  --transition-speed: 0.3s;
+  --border-radius-sm: 8px;
+  --border-radius-md: 16px;
+  --border-radius-lg: 24px;
+  --border-radius-full: 9999px;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+
+  /* Light Theme Variables (Default) */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f9fa;
+  --bg-alt: #f1f5f9;
+  --bg-glass: rgba(255, 255, 255, 0.75);
+  --text-main: #1a202c;
+  --text-muted: #4a5568;
+  --text-light: #ffffff;
+  --color-primary: #0f52ba;
+  --color-primary-rgb: 15, 82, 186;
+  --color-secondary: #3182ce;
+  --color-accent: #cca01a;
+  --color-accent-rgb: 204, 160, 26;
+  --color-accent-hover: #b08a15;
+  --border-color: #e2e8f0;
+  --shadow-md: 0 10px 20px -5px rgba(0, 0, 0, 0.05), 0 3px 6px -2px rgba(0, 0, 0, 0.02);
+  --shadow-lg: 0 20px 40px -15px rgba(0, 0, 0, 0.08), 0 5px 15px -5px rgba(0, 0, 0, 0.03);
+  --shadow-glow: none;
+  --header-height: 80px;
+}
+
+/* Dark Theme Variables */
+[data-theme="dark"] {
+  --bg-primary: #121212;
+  --bg-secondary: #1e1e1e;
+  --bg-alt: #181818;
+  --bg-glass: rgba(18, 18, 18, 0.75);
+  --text-main: #f7fafc;
+  --text-muted: #a0aec0;
+  --text-light: #ffffff;
+  --color-primary: #3b82f6;
+  --color-primary-rgb: 59, 130, 246;
+  --color-secondary: #60a5fa;
+  --color-accent: #f59e0b;
+  --color-accent-rgb: 245, 158, 11;
+  --color-accent-hover: #d97706;
+  --border-color: #2d3748;
+  --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.3), 0 4px 10px -3px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 25px 50px -12px rgba(0, 0, 0, 0.4), 0 8px 20px -6px rgba(0, 0, 0, 0.3);
+  --shadow-glow: 0 0 15px rgba(59, 130, 246, 0.25);
+}
+
+/* Base style smoothing color transition */
+*, *::before, *::after {
+  box-sizing: border-box;
+  transition: background-color var(--transition-speed) ease, 
+              color var(--transition-speed) ease, 
+              border-color var(--transition-speed) ease, 
+              box-shadow var(--transition-speed) ease;
+}

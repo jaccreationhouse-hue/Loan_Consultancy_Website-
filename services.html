@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Loan Services | FinEase Consultancy</title>
+  <meta name="description" content="Discover FinEase's wide selection of loan services: Personal, Home, Business, Gold Loans, Credit Consultation, Balance Transfers and more.">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Theme Init Script -->
+  <script src="js/theme.js"></script>
+</head>
+<body>
+
+  <!-- Page Loading Overlay -->
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-building-columns"></i> FinEase<span>Consultancy</span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner for Inner Page -->
+  <section class="hero" style="min-height: 45vh; padding-top: calc(var(--header-height) + 3rem); padding-bottom: 3rem;">
+    <div class="container" style="display: block; text-align: center;">
+      <div class="hero-content" style="max-width: 800px; margin: 0 auto;">
+        <div class="hero-badge" style="margin: 0 auto 1rem auto;">
+          <i class="fa-solid fa-gears"></i> Tailored Financial Solutions
+        </div>
+        <h1 style="font-size: 3rem; margin-bottom: 1rem;">Our <span class="accent">Loan Services</span></h1>
+        <p class="hero-subtitle" style="margin-bottom: 0;">Explore our suite of banking products designed to help you meet your dreams. We guide you from rate selection to final disbursement.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Grid Section -->
+  <section class="section-padding reveal-item">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Complete Portfolio</span>
+        <h2>Explore Our Offerings</h2>
+        <p>Whether it's buy-outs, capital scaling, or personal asset leverage, we have pre-approved paths across 20+ partners.</p>
+      </div>
+
+      <div class="grid-3">
+        <!-- 1. Personal Loan -->
+        <div class="card" id="personal-loan">
+          <div class="card-icon">
+            <i class="fa-solid fa-wallet"></i>
+          </div>
+          <h3>Personal Loan</h3>
+          <p>Instant personal funding from ₹50,000 up to ₹40 Lakhs. Fast approval, competitive interest rates, and no security collateral required.</p>
+          <a href="contact.html?loan=Personal+Loan" class="btn btn-secondary" style="margin-top: 1rem; width: 100%;">Apply Now</a>
+        </div>
+
+        <!-- 2. Home Loan -->
+        <div class="card" id="home-loan">
+          <div class="card-icon">
+            <i class="fa-solid fa-house-chimney"></i>
+          </div>
+          <h3>Home Loan</h3>
+          <p>Finance up to 90% of your property value. Custom repayment tenures up to 30 years and top-up loan options for house upgrades.</p>
+          <a href="contact.html?loan=Home+Loan" class="btn btn-secondary" style="margin-top: 1rem; width: 100%;">Apply Now</a>
+        </div>
+
+        <!-- 3. Business Loan -->
+        <div class="card" id="business-loan">
+          <div class="card-icon">
+            <i class="fa-solid fa-briefcase"></i>
+          </div>
+          <h3>Business Loan</h3>
+          <p>Fuel your enterprise growth. Secure term loans, working capital limits, or machinery financing quickly with minimal paperwork.</p>
+          <a href="contact.html?loan=Business+Loan" class="btn btn-secondary" style="margin-top: 1rem; width: 100%;">Apply Now</a>
+        </div>
+
+        <!-- 4. Education Loan -->
+        <div class="card" id="education-loan">
+          <div class="card-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <h3>Education Loan</h3>
+          <p>Fund local or international education. Grace periods during course durations and income-tax deduction benefits under Sec 80E.</p>
+          <a href="contact.html?loan=Education+Loan" class="btn btn-secondary" style="margin-top: 1rem; width: 100%;">Apply Now</a>
+        </div>
+
+        <!-- 5. Vehicle Loan -->
+        <div class="card" id="vehicle-loan">
+          <div class="card-icon">
+            <i class="fa-solid fa-car"></i>
+          </div>
+          <h3>Vehicle Loan</h3>
+          <p>Get up to 100% on-road price funding for your dream cars or bikes. Low processing charges and flexible EMI tenures.</p>
+          <a href="contact.html?loan=Vehicle+Loan" class="btn btn-secondary" style="margin-top: 1rem; width: 100%;">Apply Now</a>
+        </div>
+
+        <!-- 6. Mortgage Loan -->
+        <div class="card" id="mortgage-loan">
+          <div class="card-icon">
+            <i class="fa-solid fa-building"></i>
+          </div>
+          <h3>Mortgage Loan</h3>
+          <p>Leverage your owned residential or commercial property to get long-term liquidity at highly attractive mortgage rates.</p>
+          <a href="contact.html?loan=Mortgage+Loan" class="btn btn-secondary" style="margin-top: 1rem; width: 100%;">Apply Now</a>
+        </div>
+
+        <!-- 7. Loan Against Property -->
+        <div class="card" id="loan-against-property">
+          <div class="card-icon">
+            <i class="fa-solid fa-key"></i>
+          </div>
+          <h3>Loan Against Property (LAP)</h3>
+          <p>Unlock high loan amounts using your properties as collateral. Best suited for massive corporate expansion plans or debts clearance.</p>
+          <a href="contact.html?loan=Loan+Against+Property" class="btn btn-secondary" style="margin-top: 1rem; width: 100%;">Apply Now</a>
+        </div>
+
+        <!-- 8. Gold Loan Assistance -->
+        <div class="card" id="gold-loan">
+          <div class="card-icon">
+            <i class="fa-solid fa-coins"></i>
+          </div>
+          <h3>Gold Loan Assistance</h3>
+          <p>Quick financial aid leveraging your family gold. Same-day approvals, lowest per-gram rates, and multiple interest payment modes.</p>
+          <a href="contact.html?loan=Gold+Loan+Assistance" class="btn btn-secondary" style="margin-top: 1rem; width: 100%;">Apply Now</a>
+        </div>
+
+        <!-- 9. Credit Score Consultation -->
+        <div class="card" id="credit-consultation">
+          <div class="card-icon">
+            <i class="fa-solid fa-chart-pie"></i>
+          </div>
+          <h3>Credit Score Consultation</h3>
+          <p>Experiencing loan rejections? Our experts analyze credit reports, identify errors, and guide your score improvement roadmap.</p>
+          <a href="contact.html?loan=Credit+Score+Consultation" class="btn btn-secondary" style="margin-top: 1rem; width: 100%;">Apply Now</a>
+        </div>
+
+        <!-- 10. Balance Transfer -->
+        <div class="card" id="balance-transfer">
+          <div class="card-icon">
+            <i class="fa-solid fa-right-left"></i>
+          </div>
+          <h3>Balance Transfer</h3>
+          <p>Tired of high EMIs? Switch your existing active home or business loans to cheaper interest banks. Save lakhs in interest payout.</p>
+          <a href="contact.html?loan=Balance+Transfer" class="btn btn-secondary" style="margin-top: 1rem; width: 100%;">Apply Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Unsure which loan is right for you?</h2>
+        <p>Our loan advisors offer customized consultations for free. Let us help you calculate rates and choose.</p>
+        <a href="contact.html" class="btn btn-accent btn-lg">Consult Our Advisors <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scroll-to-Top Button -->
+  <button id="scrollTopBtn" class="scroll-to-top" aria-label="Scroll to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand column -->
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 1.5rem; display: inline-flex;">
+            <i class="fa-solid fa-building-columns"></i> FinEase
+          </a>
+          <p>Your premium loan consultancy partner. Helping you secure your financial needs through rapid approvals and banking networks.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Loan Services -->
+        <div class="footer-col">
+          <h4>Loan Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#personal-loan">Personal Loan</a></li>
+            <li><a href="services.html#home-loan">Home Loan</a></li>
+            <li><a href="services.html#business-loan">Business Loan</a></li>
+            <li><a href="services.html#education-loan">Education Loan</a></li>
+            <li><a href="services.html#vehicle-loan">Vehicle Loan</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Newsletter -->
+        <div class="footer-col">
+          <h4>Contact Details</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt"></i> 102, Prime Plaza, Corporate Road, Bandra West, Mumbai - 400050</li>
+            <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+            <li><i class="fas fa-envelope"></i> contact@fineaseconsultancy.com</li>
+          </ul>
+          
+          <h4 style="margin-top: 1.5rem; font-size: 1.1rem;">Newsletter</h4>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+            <input type="email" placeholder="Your Email Address" required>
+            <button type="submit" class="btn btn-primary" style="padding: 0.6rem 1rem; font-size: 0.9rem;">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 FinEase Consultancy. All Rights Reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="js/script.js"></script>
+</body>
+</html>

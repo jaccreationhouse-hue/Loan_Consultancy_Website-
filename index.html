@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Trusted Loan Consultancy Partner | FinEase Consultancy</title>
+  <meta name="description" content="Secure the right personal, home, or business loan with FinEase. Fast approvals, lowest interest guidance, trusted financial experts.">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Theme Init Script (Pre-renders correct theme color) -->
+  <script src="js/theme.js"></script>
+</head>
+<body>
+
+  <!-- Page Loading Overlay -->
+  <div id="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-building-columns"></i> FinEase<span>Consultancy</span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" aria-label="Open mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-shield-halved"></i> 100% Trusted Finance Partner
+        </div>
+        <h1>Your Trusted <span class="accent">Loan Consultancy</span> Partner</h1>
+        <p class="hero-subtitle">Helping Individuals and Businesses Secure the Right <span class="typed-text" style="color: var(--color-primary); font-weight: 700;"></span><span class="cursor">&nbsp;</span> with Ease.</p>
+        <div class="hero-btns">
+          <a href="contact.html" class="btn btn-primary">Apply Now <i class="fas fa-arrow-right"></i></a>
+          <a href="contact.html#consultation" class="btn btn-secondary">Get Free Consultation</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-img-wrapper">
+          <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80" alt="Finance and Loan Consultancy Meeting">
+        </div>
+        <!-- Floating Glass Cards -->
+        <div class="floating-card floating-card-1">
+          <i class="fa-solid fa-circle-check"></i>
+          <div class="floating-card-info">
+            <h4>Fast Approval</h4>
+            <p>Under 24 hours</p>
+          </div>
+        </div>
+        <div class="floating-card floating-card-2">
+          <i class="fa-solid fa-percent"></i>
+          <div class="floating-card-info">
+            <h4>Lowest Rates</h4>
+            <p>Starts at 8.45% p.a.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Loan Categories Grid -->
+  <section class="section-padding reveal-item" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Our Services</span>
+        <h2>Explore Loan Categories</h2>
+        <p>Choose from our wide range of tailored financial solutions designed to meet your specific borrowing needs.</p>
+      </div>
+      
+      <div class="grid-3">
+        <!-- Personal Loan -->
+        <div class="card">
+          <div class="card-icon">
+            <i class="fa-solid fa-wallet"></i>
+          </div>
+          <h3>Personal Loan</h3>
+          <p>Get instant funds for your travel, medical, wedding, or multi-purpose emergency expenses with minimal documentation.</p>
+          <a href="services.html#personal-loan" class="card-link">Learn More <i class="fas fa-chevron-right"></i></a>
+        </div>
+        
+        <!-- Home Loan -->
+        <div class="card">
+          <div class="card-icon">
+            <i class="fa-solid fa-house-chimney"></i>
+          </div>
+          <h3>Home Loan</h3>
+          <p>Turn your dream home into reality with our flexible repayment terms, easy documentation, and customized EMI schemes.</p>
+          <a href="services.html#home-loan" class="card-link">Learn More <i class="fas fa-chevron-right"></i></a>
+        </div>
+
+        <!-- Business Loan -->
+        <div class="card">
+          <div class="card-icon">
+            <i class="fa-solid fa-briefcase"></i>
+          </div>
+          <h3>Business Loan</h3>
+          <p>Expand operations, buy inventory, or boost working capital with unsecured business loans at competitive interest rates.</p>
+          <a href="services.html#business-loan" class="card-link">Learn More <i class="fas fa-chevron-right"></i></a>
+        </div>
+
+        <!-- Education Loan -->
+        <div class="card">
+          <div class="card-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+          </div>
+          <h3>Education Loan</h3>
+          <p>Finance your academic goals globally. Cover tuition fees, boarding, and travel expenses with flexible repayment paths.</p>
+          <a href="services.html#education-loan" class="card-link">Learn More <i class="fas fa-chevron-right"></i></a>
+        </div>
+
+        <!-- Vehicle Loan -->
+        <div class="card">
+          <div class="card-icon">
+            <i class="fa-solid fa-car"></i>
+          </div>
+          <h3>Vehicle Loan</h3>
+          <p>Drive home your dream car or two-wheeler with quick loan verification, high financing margins, and attractive terms.</p>
+          <a href="services.html#vehicle-loan" class="card-link">Learn More <i class="fas fa-chevron-right"></i></a>
+        </div>
+
+        <!-- Mortgage Loan -->
+        <div class="card">
+          <div class="card-icon">
+            <i class="fa-solid fa-building"></i>
+          </div>
+          <h3>Mortgage Loan</h3>
+          <p>Unlock the hidden value of your commercial or residential property to fund your long-term business or personal needs.</p>
+          <a href="services.html#mortgage-loan" class="card-link">Learn More <i class="fas fa-chevron-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us Section -->
+  <section class="section-padding why-us reveal-item" id="why-us">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Why Choose Us</span>
+        <h2>The FinEase Advantage</h2>
+        <p>We pride ourselves on offering transparent guidance, secure environments, and multiple bank networks to secure you the best deal.</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="card why-card">
+          <div class="card-icon">
+            <i class="fa-solid fa-bolt"></i>
+          </div>
+          <h3>Fast Approval</h3>
+          <p>Quick digital evaluation guarantees speedier processing and fast disbursements directly to your account.</p>
+        </div>
+
+        <div class="card why-card">
+          <div class="card-icon">
+            <i class="fa-solid fa-percent"></i>
+          </div>
+          <h3>Lowest Interest Guidance</h3>
+          <p>We compare rates from 20+ top-tier banking partners to find the absolute lowest rates for your profile.</p>
+        </div>
+
+        <div class="card why-card">
+          <div class="card-icon">
+            <i class="fa-solid fa-user-tie"></i>
+          </div>
+          <h3>Trusted Financial Experts</h3>
+          <p>Our dedicated loan advisors guide you at every single step, ensuring a highly stress-free application process.</p>
+        </div>
+
+        <div class="card why-card">
+          <div class="card-icon">
+            <i class="fa-solid fa-lock"></i>
+          </div>
+          <h3>Secure Documentation</h3>
+          <p>Your documents and private information are handled with state-of-the-art security, encryption, and confidentiality.</p>
+        </div>
+
+        <div class="card why-card">
+          <div class="card-icon">
+            <i class="fa-solid fa-handshake"></i>
+          </div>
+          <h3>Multiple Banking Partners</h3>
+          <p>Strong ties with public banks, private banks, and leading NBFCs give you wider, better options.</p>
+        </div>
+
+        <div class="card why-card">
+          <div class="card-icon">
+            <i class="fa-solid fa-eye"></i>
+          </div>
+          <h3>Transparent Process</h3>
+          <p>Zero hidden charges, zero upfront brokerage surprises. Clear communication from consultation to disbursement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Loan Process Timeline -->
+  <section class="section-padding timeline-section reveal-item" id="timeline">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">How It Works</span>
+        <h2>Our Simple 4-Step Process</h2>
+        <p>Getting a loan has never been easier. Follow our simple, seamless path to secure your required capital.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item left reveal-item">
+          <div class="timeline-content">
+            <div class="timeline-number">01</div>
+            <h3>Apply Online</h3>
+            <p>Fill out our simple digital query form with your basic personal details and loan requirements in just 2 minutes.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right reveal-item">
+          <div class="timeline-content">
+            <div class="timeline-number">02</div>
+            <h3>Submit Documents</h3>
+            <p>Safely upload your KYC documents, income proofs, and bank statements through our secure portal.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item left reveal-item">
+          <div class="timeline-content">
+            <div class="timeline-number">03</div>
+            <h3>Verification</h3>
+            <p>Our expert advisors analyze your application and match it with the best banking partner for quick approval.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right reveal-item">
+          <div class="timeline-content">
+            <div class="timeline-number">04</div>
+            <h3>Approval & Disbursement</h3>
+            <p>Get formal sanction letters, sign the agreement digitally, and watch the funds hit your account immediately.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics Counter Section -->
+  <section class="section-padding stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="10000" data-suffix="+">0</h3>
+          <p>Happy Clients</p>
+        </div>
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="500" data-prefix="₹" data-suffix=" Cr+">0</h3>
+          <p>Loans Processed</p>
+        </div>
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="20" data-suffix="+">0</h3>
+          <p>Banking Partners</p>
+        </div>
+        <div class="stat-item">
+          <h3 class="stat-number" data-target="15" data-suffix="+">0</h3>
+          <p>Years Experience</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section-padding testimonials reveal-item">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Testimonials</span>
+        <h2>What Our Customers Say</h2>
+        <p>Read inspiring stories from individuals and business owners who unlocked their growth using FinEase.</p>
+      </div>
+
+      <div class="testimonials-slider-container">
+        <div class="testimonials-wrapper">
+          
+          <!-- Testimonial 1 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <span class="quote-icon"><i class="fas fa-quote-left"></i></span>
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">"FinEase helped me secure my home loan when multiple other banks rejected me. Their support team was highly professional and guided me through the entire verification stage smoothly. Highly recommended!"</p>
+              <div class="testimonial-user">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&h=150&q=80" alt="Rajesh Kumar" class="testimonial-img">
+                <h4>Rajesh Kumar</h4>
+                <p>Homeowner, Delhi</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <span class="quote-icon"><i class="fas fa-quote-left"></i></span>
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+              </div>
+              <p class="testimonial-text">"As a startup founder, finding funding without collateral is tough. The business advisors at FinEase understood my requirements and matched me with an NBFC that offered cheap working capital."</p>
+              <div class="testimonial-user">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&h=150&q=80" alt="Priya Sharma" class="testimonial-img">
+                <h4>Priya Sharma</h4>
+                <p>CEO, TechSolve Solutions</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <span class="quote-icon"><i class="fas fa-quote-left"></i></span>
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">"Thanks to their education loan consultancy, my daughter is pursuing her Master's in the UK. The process was stress-free and the interest rate we got was lower than market average."</p>
+              <div class="testimonial-user">
+                <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=150&h=150&q=80" alt="Amit Patel" class="testimonial-img">
+                <h4>Amit Patel</h4>
+                <p>Govt. Employee, Mumbai</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        
+        <!-- Dot Navigation -->
+        <div class="slider-controls"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call To Action (CTA) Section -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Need Financial Assistance?</h2>
+        <p>Get expert advice and the lowest interest rates custom-tailored for your credit profile. Apply today.</p>
+        <a href="contact.html" class="btn btn-accent btn-lg">Apply Now <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scroll-to-Top Button -->
+  <button id="scrollTopBtn" class="scroll-to-top" aria-label="Scroll to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand column -->
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 1.5rem; display: inline-flex;">
+            <i class="fa-solid fa-building-columns"></i> FinEase
+          </a>
+          <p>Your premium loan consultancy partner. Helping you secure your financial needs through rapid approvals and banking networks.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Loan Services -->
+        <div class="footer-col">
+          <h4>Loan Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#personal-loan">Personal Loan</a></li>
+            <li><a href="services.html#home-loan">Home Loan</a></li>
+            <li><a href="services.html#business-loan">Business Loan</a></li>
+            <li><a href="services.html#education-loan">Education Loan</a></li>
+            <li><a href="services.html#vehicle-loan">Vehicle Loan</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Newsletter -->
+        <div class="footer-col">
+          <h4>Contact Details</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-map-marker-alt"></i> 102, Prime Plaza, Corporate Road, Bandra West, Mumbai - 400050</li>
+            <li><i class="fas fa-phone-alt"></i> +91 98765 43210</li>
+            <li><i class="fas fa-envelope"></i> contact@fineaseconsultancy.com</li>
+          </ul>
+          
+          <h4 style="margin-top: 1.5rem; font-size: 1.1rem;">Newsletter</h4>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+            <input type="email" placeholder="Your Email Address" required>
+            <button type="submit" class="btn btn-primary" style="padding: 0.6rem 1rem; font-size: 0.9rem;">Subscribe</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 FinEase Consultancy. All Rights Reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="js/script.js"></script>
+</body>
+</html>
